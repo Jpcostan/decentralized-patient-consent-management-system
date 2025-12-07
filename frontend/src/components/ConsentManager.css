@@ -1,0 +1,26 @@
+.tx-status {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.tx-status--pending {
+  background: #fff7e6;
+  border: 1px solid #ffc107;
+}
+
+.tx-status--success {
+  background: #e6ffed;
+  border: 1px solid #28a745;
+}
+
+.tx-status--error {
+  background: #ffe6e6;
+  border: 1px solid #dc3545;
+}
+
+.tx-status--info {
+  background: #e6f0ff;
+  border: 1px solid #007bff;
+}
